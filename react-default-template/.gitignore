@@ -11,6 +11,8 @@ node_modules
 dist
 dist-ssr
 *.local
+package-lock.json
+.vite
 
 # Editor directories and files
 .vscode/*

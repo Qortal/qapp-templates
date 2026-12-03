@@ -3,7 +3,6 @@ import Layout from './styles/Layout';
 import { publicSalt } from './qapp-config';
 
 export const AppWrapper = () => {
-
   return (
     <GlobalProvider
       config={{
