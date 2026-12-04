@@ -21,7 +21,7 @@
     "@mui/system": "^9.2.0",
     "i18next": "^26.3.6",
     "jotai": "^2.12.4",
-    "qapp-core": "^1.0.80",
+    "qapp-core": "^1.1.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-i18next": "^17.0.11",
