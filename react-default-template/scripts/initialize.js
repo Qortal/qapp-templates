@@ -18,13 +18,14 @@ try {
 } catch {
   // File does not exist, proceed to create it
   const publicSalt = randomBytes(32).toString('base64');
-  const tsContent = `export const publicSalt = "${publicSalt}";\n`;
+  const tsContent = `export const publicSalt = '${publicSalt}';\n`;
 
   try {
     await writeFile(filePath, tsContent, 'utf8');
-    console.log('✅ qapp-config.ts has been created with a unique public salt.');
+    console.log(
+      '✅ qapp-config.ts has been created with a unique public salt.'
+    );
   } catch (error) {
     console.error('❌ Error writing qapp-config.ts:', error);
   }
 }
-
